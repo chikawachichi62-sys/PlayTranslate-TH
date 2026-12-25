@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#111216"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PlayTranslate"
+            android:textColor="#F5F5F7"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="24dp"
+            android:text="กำลังเตรียมโมเดลแปลออฟไลน์..."
+            android:textColor="#A0A4B0"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ภาษาต้นทาง"
+            android:textColor="#D0D4E0"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgSourceLang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="20dp"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rbJapanese"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:checked="true"
+                android:text="ญี่ปุ่น → ไทย"
+                android:textColor="#F5F5F7" />
+
+            <RadioButton
+                android:id="@+id/rbEnglish"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="อังกฤษ → ไทย"
+                android:textColor="#F5F5F7" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="โหมดการแปล"
+            android:textColor="#D0D4E0"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgEngine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rbOffline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="ออฟไลน์ (ML Kit — ฟรี เร็ว ไม่ใช้เน็ต)"
+                android:textColor="#F5F5F7" />
+
+            <RadioButton
+                android:id="@+id/rbGemini"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Gemini API (แปลบทพูดเกม/มังงะเป็นธรรมชาติ)"
+                android:textColor="#F5F5F7" />
+        </RadioGroup>
+
+        <EditText
+            android:id="@+id/etApiKey"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"
+            android:background="#1D2028"
+            android:hint="วาง Gemini API Key (ถ้าใช้โหมด Gemini)"
+            android:inputType="textPassword"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#6E7382"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:backgroundTint="#2E7D32"
+            android:text="เปิดปุ่มลอยแปลหน้าจอ"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnStop"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#C62828"
+            android:text="ปิดปุ่มลอย"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:lineSpacingExtra="4dp"
+            android:text="วิธีใช้: แตะปุ่มลอย 1 ครั้งเพื่อแปลทั้งจอ • แตะที่ไหนก็ได้บนคำแปลเพื่อซ่อน • ลากปุ่มย้ายมุมจอได้"
+            android:textColor="#8A8F9E"
+            android:textSize="13sp" />
+    </LinearLayout>
+</ScrollView>
